@@ -1,49 +1,37 @@
-# 👋 Hello, I'm Guillaume
+## Guillaume Meunier
 
-🇫🇷 Étudiant en BTS SIO SLAM | 🇬🇧 IT Student in BTS SIO SLAM
+- 🔗 **Portfolio:** [Mon site web](https://gmeunier.fr)
+- 💼 **LinkedIn:** [Mon profil Linkedin](https://www.linkedin.com/in/guillaume-meunier-26b25a311)
 
-## About me
+> This README is also available in English [here](README-EN.md).
 
-I am currently a **2nd-year BTS SIO student**, specializing in **SLAM (Software Development)**.
+### À propos de moi
 
-I live in **Charente, France**.
+Je suis actuellement en 2ème année de BTS Services Informatiques aux Organisations (SIO), option Solutions Logicielles et Applications Métiers (SLAM). Passionné par le développement, je partage régulièrement mes projets personnels sur GitHub et contribue à des projets open source.
 
-Passionate about software development, I regularly build personal projects to improve my skills.
+### Expériences professionnelles
 
-Public projects:
-- [Matrix Java](https://github.com/guiguitator/matrix-java)
-- [My Portfolio](https://github.com/guiguitator/portfolio)
+**Stage chez Viktory**
+- Développement et intégration sur le CRM Oxiva
+- Utilisation et intégration de l’API Ringover
 
-### Professional Experience
+**Stage au Lycée Elie Vinet (Barbezieux)**
+- Ajout de fonctionnalités au CMS de l’établissement
+- Amélioration des outils de gestion de contenu du site web
+- Mise à jour de l'interface 
 
-**Internship at Viktory**
-- Worked on the **Oxiva CRM**
-- Integrated and used the **Ringover API**
-
-**Internship at Elie Vinet High School (Barbezieux)**
-- Added new features to their **CMS**
-- Improved website content management tools
-
-### Technical Skills
+### Compétences techniques
 
 - Java
-- HTML / CSS / JavaScript
-- Symfony
 - PHP
-- SQL (MySQL & PostgreSQL)
+- HTML / CSS / JavaScript
+- SQL (MySQL, PostgreSQL)
 - Python
+- Symfony
+- ...
 
-English level: **B2**
-
-🔗 LinkedIn: [My LinkedIn profile](https://www.linkedin.com/in/guillaume-meunier-26b25a311)
-
----
-
-## 📊 GitHub Stats
+Niveau d’anglais : B2
 
 <div align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=guiguitator&theme=dark">
-</div>
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guiguitator&layout=compact&theme=dark">
 </div>
